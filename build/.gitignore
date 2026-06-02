@@ -1,0 +1,5 @@
+# raw private source files (not redistributed in the deliverable repo)
+assets/manuscript.docx
+assets/template.pptx
+assets/CRF-meta.xlsx
+recover.py
