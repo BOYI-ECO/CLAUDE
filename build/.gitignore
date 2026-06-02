@@ -2,4 +2,11 @@
 assets/manuscript.docx
 assets/template.pptx
 assets/CRF-meta.xlsx
+assets/manuscript_text.txt
 recover.py
+
+# build / QA intermediates
+__pycache__/
+*.pyc
+figs/contact_bg.png
+template/
